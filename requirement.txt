@@ -1,0 +1,7 @@
+streamlit
+requests
+pandas
+plotly
+openai
+folium
+streamlit-folium
